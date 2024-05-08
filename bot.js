@@ -49,6 +49,7 @@ Please send me a video url. Thank you! 😊
         "Please wait, audio is sending... ⏳"
       );
       await sendAudio(chatId, videoUrl, audio_wait);
+      await bot.answerCallbackQuery(data.id);
     } catch (error) {
       console.log(error, "error !!!");
       await bot.deleteMessage(chatId, audio_wait.message_id);
